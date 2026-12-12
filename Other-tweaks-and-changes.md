@@ -27,11 +27,15 @@ Now sells farm animals (in spawn egg form) at levels 4 and 5 to help you kick-st
 **Wandering Trader:**
 Always sells one Villager's Request at a highly discounted price.
 
-## Other notable changes
+## Loot changes
+Aside from the addition of tablet fragments, some loot tables have been tweaked.
 
+Structure loot, in particular Bastion and Trial Chamber loot, no longer contain diamond gear and instead include some of disenchanted's new items.
+
+Fishing up treasure is now more common, and the treasure loot table has been consolidated to include less useless stuff and some new items. You can now also fish up saplings of any kind as well as prismarine shards.
+
+## Other changes
 Wool blocks can now be crafted down into 4 string; likewise, amethyst blocks can be broken down into 4 amethyst shards.
-
-Structure loot, in particular Bastion and Trial Chamber loot, has been tweaked slightly to no longer contain diamond gear and include some of disenchanted's new items.
 
 And some other stuff i almost certainly forgot :)
 
