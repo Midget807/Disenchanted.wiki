@@ -1,4 +1,4 @@
-
+<img width="1920" height="670" alt="Header_Photo_3" src="https://github.com/user-attachments/assets/108d5c59-3448-48f5-b557-b5eb76fe32a9" />
 ## Enchanting table & grindstone
 The enchanting table has been renamed to the **Table of Inspiration** and allows you to ~~gamble~~, uhh, roll your experience levels for random armor trims. If you have more than 40 levels you are guaranteed one of the Eye, Spire or Silence armor trims, but extra experience will be consumed. The Table of Inspiration also allows you to transmutate amethyst shards into echo shards at the cost of experience.
 
@@ -32,3 +32,4 @@ Wool blocks can now be crafted down into 4 string; likewise, amethyst blocks can
 Structure loot, in particular Bastion and Trial Chamber loot, has been tweaked slightly to no longer contain diamond gear and include some of disenchanted's new items.
 
 And some other stuff i almost certainly forgot :)
+
