@@ -1,30 +1,31 @@
-<img width="1920" alt="header_2" src="https://github.com/user-attachments/assets/1f47eeec-1c22-48ce-9cd6-d07745a73d39" />
+<img width="1920" alt="Visual header" src="https://github.com/user-attachments/assets/1f47eeec-1c22-48ce-9cd6-d07745a73d39" />
 
 ## Mythics: Overview
 
-Each mythic weapon requires it's own ritual shard that is required to be crafted from rare materials. Only 1 of each can exist.
-Right clicking reinforced deepslate located at the Shrine will begin the summoning ritual that will last for 15 minutes before the mythic weapon manifests. 
+Mythics are unique and powerful weapons, each with 3 abilities and an innate enchantment. Each mythic weapon is obtained through crafting its respective ritual shard from rare materials (recipes can be viewed in JEI), and using the ritual shard on a reinforced deepslate at the Mythic Shrine (**TBC**). Doing so will alert everyone online and begin a 15 minute summoning ritual, after which the mythic will drop. _Each mythic ritual can only be completed once, so there may only be one of each mythic._
 
-The Abyssopalegic Shard - Begins the ritual for the Scylla.
+The ritual shards are as follows:
 
-The Infernal Shard - Begins the ritual for the Draconian Edge.
+**The Abyssopalegic Shard**: Begins the ritual for the Scylla.
 
-The Fractured Shard - Begins the ritual for the Sky Fracture.
+**The Infernal Shard**: Begins the ritual for the Draconian Edge.
 
-## Scylla
-The Scylla is an ocean themed dagger that is enchanted with riptide and is centred around debuff application.
+**The Fractured Shard**: Begins the ritual for the Sky Fracture.
 
-<img width="534" height="594" alt="Screenshot 2026-12-12 at 7 07 25 pm" src="https://github.com/user-attachments/assets/81acd74a-3cd0-4cea-823f-056d36e7f4f4" />
+## Scylla Fang
+The Scylla Fang is an ocean-themed dagger with innate riptide. Its abilities focus on debuff application and supremacy when fighting in water.
+
+<img width = "300" alt="Tooltip for the Scylla Fang" src="https://github.com/user-attachments/assets/81acd74a-3cd0-4cea-823f-056d36e7f4f4" />
 
 
 ## Draconian Edge
-The Draconian Edge is a fire themed sword that is enchanted with fire aspect and is centred around high raw damage output. 
+The Draconian Edge is a fire-themed sword with innate fire aspect. It grants its wielder high damage output and defence with a powerful active ability.
 
-<img width="524" height="690" alt="Screenshot 2026-12-12 at 7 08 27 pm" src="https://github.com/user-attachments/assets/7a4cd045-9465-41f6-90da-725c4f4e910b" />
+<img width = "300" alt="Tooltip for the Draconian Edge" src="https://github.com/user-attachments/assets/7a4cd045-9465-41f6-90da-725c4f4e910b" />
 
 
 ## Sky Fracture
-The Sky Fracture is a sky themed spear that is enchanted with lunge and is centred around high mobility and utility.
+The Sky Fracture is a sky-themed spear with innate lunge. Its abilities are centered around utility and outmaneuvering opponents.
 
-<img width="493" height="540" alt="Screenshot 2026-12-12 at 7 08 10 pm" src="https://github.com/user-attachments/assets/4f6d157e-c02e-4e5b-99ec-9a52869b8958" />
+<img width = "300" alt="Tooltip for the Sky Fracture" src="https://github.com/user-attachments/assets/4f6d157e-c02e-4e5b-99ec-9a52869b8958" />
 
