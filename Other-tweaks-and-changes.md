@@ -1,4 +1,4 @@
-<img width="1920" height="670" alt="Header_Photo_3" src="https://github.com/user-attachments/assets/108d5c59-3448-48f5-b557-b5eb76fe32a9" />
+<img width="640" height="223" alt="Header_Photo_3" src="https://github.com/user-attachments/assets/108d5c59-3448-48f5-b557-b5eb76fe32a9" />
 
 
 ## Enchanting table & grindstone
