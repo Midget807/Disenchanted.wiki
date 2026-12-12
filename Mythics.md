@@ -2,7 +2,6 @@
 
 ## Mythics: Overview
 
-<img width="1920" height="670" alt="header_2" src="https://github.com/user-attachments/assets/761dba7a-c403-45b9-9596-bfb238d67f08" />
 Each mythic weapon requires it's own ritual shard that is required to be crafted from rare materials. Only 1 of each can exist.
 Right clicking reinforced deepslate located at the Shrine will begin the summoning ritual that will last for 15 minutes before the mythic weapon manifests. 
 
