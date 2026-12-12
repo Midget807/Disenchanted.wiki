@@ -26,5 +26,5 @@ The Draconian Edge is a fire themed sword that is enchanted with fire aspect and
 ## Sky Fracture
 The Sky Fracture is a sky themed spear that is enchanted with lunge and is centred around high mobility and utility.
 
-
+<img width="493" height="540" alt="Screenshot 2026-12-12 at 7 08 10 pm" src="https://github.com/user-attachments/assets/4f6d157e-c02e-4e5b-99ec-9a52869b8958" />
 
