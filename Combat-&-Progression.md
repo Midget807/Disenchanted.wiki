@@ -30,8 +30,6 @@ Maces (hopefully) have been nerfed with a 60s cooldown after successful smash at
 
 Goat horns, obtainable from weaponsmiths, now provide strength 1 for 1m 30s and glowing. They have a 5m cooldown. 
 
-Grindstones now provide haste for 20 WHOLE MINUTES on right click.
-
 Wind charges now have a 2.5s cooldown to prevent "high airtime gameplay".
 
 Cobwebs are craftable from string.
