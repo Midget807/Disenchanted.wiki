@@ -1,5 +1,5 @@
 
-## Villager Changes
+## Enchanting table & grindstone
 
 
 ## Villager Changes
@@ -21,7 +21,7 @@ Now sells farm animals (in spawn egg form) at levels 4 and 5 to help you kick-st
 **Wandering Trader:**
 Always sells one Villager's Request at a highly discounted price.
 
-## Other notable things
+## Other notable changes
 
 **Structure loot**
 has been tweaked slightly to no longer contain diamond gear and include some of disenchanted's new items.
