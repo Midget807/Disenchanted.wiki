@@ -1,7 +1,7 @@
+<img width="1920" alt="Visual Header" src="https://github.com/user-attachments/assets/72721be6-1ea4-4d70-9bc3-dd54aef367fd" />
+
 # WORK IN PROGRESS
 This page is very, very unfinished! I will do it tomorrow or later tonight
-
-<img width="1920" alt="Visual Header" src="https://github.com/user-attachments/assets/72721be6-1ea4-4d70-9bc3-dd54aef367fd" />
 
 ## Combat Changes
 
