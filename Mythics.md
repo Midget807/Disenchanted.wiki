@@ -1,5 +1,8 @@
-## Shards and Rituals
+<img width="1920" alt="header_2" src="https://github.com/user-attachments/assets/1f47eeec-1c22-48ce-9cd6-d07745a73d39" />
 
+## Mythics: Overview
+
+<img width="1920" height="670" alt="header_2" src="https://github.com/user-attachments/assets/761dba7a-c403-45b9-9596-bfb238d67f08" />
 Each mythic weapon requires it's own ritual shard that is required to be crafted from rare materials. Only 1 of each can exist.
 Right clicking reinforced deepslate located at the Shrine will begin the summoning ritual that will last for 15 minutes before the mythic weapon manifests. 
 
@@ -24,5 +27,5 @@ The Draconian Edge is a fire themed sword that is enchanted with fire aspect and
 ## Sky Fracture
 The Sky Fracture is a sky themed spear that is enchanted with lunge and is centred around high mobility and utility.
 
-<img width="493" height="540" alt="Screenshot 2026-12-12 at 7 08 10 pm" src="https://github.com/user-attachments/assets/4f6d157e-c02e-4e5b-99ec-9a52869b8958" />
+
 
