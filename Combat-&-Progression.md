@@ -14,6 +14,8 @@ Chainmail armour ???
 
 Iron armour now provides additional armour and armour hardness, in addition to 1 bonus attack damage in exchange for slightly reduced speed.
 
+Gold armour is now meta, heavily increasing movement speed, step height and movement efficiency.
+
 Diamond armour remains vanilla?
 
 Netherite armour now provides additional armour hardness and increased max health in exchange for reduced speed. 
