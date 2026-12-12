@@ -2,6 +2,6 @@
 
 The goal of Disenchanted is to encourage PVP by making Minecraft's equipment more RPG-like and less grindy through tweaking progression, combat, and overhauling enchantments to be innate to specific tools and materials rather than applied at an enchanting table. It also adds four shiny (overpowered?) Mythic weapons for you to fight over.
 
-This wiki serves as a general reference for Disenchanted. **Crafting recipes can be viewed with JEI in-game **and the Disenchanted advancements tab provides a general progression overview.
+This wiki serves as a general reference for Disenchanted. **Crafting recipes can be viewed with JEI in-game** and the Disenchanted advancements tab provides a general progression overview.
 
 Some useful pages:
