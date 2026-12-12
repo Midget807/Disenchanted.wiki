@@ -1,6 +1,7 @@
 ## Shards and Rituals
 
-Each mythic weapon requires it's own ritual shard that is required to be crafted from rare materials. Right clicking reinforced deepslate located at the Shrine will begin the summoning ritual that will last for 15 minutes before the mythic weapon manifests. 
+Each mythic weapon requires it's own ritual shard that is required to be crafted from rare materials. Only 1 of each can exist.
+Right clicking reinforced deepslate located at the Shrine will begin the summoning ritual that will last for 15 minutes before the mythic weapon manifests. 
 
 The Abyssopalegic Shard - Begins the ritual for the Scylla.
 
