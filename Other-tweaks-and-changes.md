@@ -6,7 +6,7 @@ The enchanting table has been renamed to the **Table of Inspiration** and allows
 
 The grindstone UI has been removed. Instead, right-clicking the grindstone with any tool grants **Haste I** for 20 minutes.
 
-(For those interested in the silence trim rates (hi Jack!), it is *roughly* 1 in 50 for a small roll and 1 in 3 for a large roll.)
+<sub>(For those interested in the silence trim rates (hi Jack!), it is *roughly* 1 in 50 for a small roll and 1 in 3 for a large roll.)
 
 ## Villager Changes
 Villages no **longer generate naturally**. Instead, you can find _Villager's Requests_ in chests and fishing loot, which you can use to spawn villagers. Villager trades have also been tweaked to reflect Disenchanted's progression and combat changes.
