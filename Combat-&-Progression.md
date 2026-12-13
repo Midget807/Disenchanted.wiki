@@ -3,6 +3,17 @@
 # WORK IN PROGRESS
 This page is very, very unfinished! I will do it tomorrow or later tonight
 
+## Combat Mechanics
+Combat has been tweaked and rebalanced to compensate for the lack of Protection enchantments.
+
+Maces now have a 60-second cooldown upon landing a successful smash attack, and mace attribute swapping has been removed (it was far too overpowered without protection enchantments). The ender pearl cooldown has been increased to 60 seconds.
+
+Blowing a goat horn now grants 60 seconds of strength to nearby players with a 5 minute cooldown. Goat horns have been added to chest loot, fishing, and are sold by the weaponsmith at level 3.
+
+Damage potions have been nerfed to compensate for the lack of sharpness and protection. Strength potions now only give +1 attack damage _per level_, and weakness potions grant -2 attack damage. Instant harming now deals 3 damage per level instead of 6.
+
+Cobwebs are now craftable from string, and the price of golden apples have been halved.
+
 ## Progression & Equipment
 
 **Durability and _applied_ enchantments have been entirely removed**. Tweaks have been made to crafting so that earlygame gear is cheaper and mid-lategame gear is more expensive (there are no enchantments to apply anymore, so the total time to get max gear is much lower). 
@@ -35,17 +46,3 @@ All armor is now crafted using armor plating (use JEI to see recipes in-game), a
 **Diamond / Paladin's armor**: Retains vanilla stats. Offers superior protection without sacrificing movement speed. Has innate projectile protection.
 
 **Netherite / Titan's armor**: Powerful but heavy; the full set grants 2 bonus hearts at the cost of movement speed. Has innate fire protection.
-
-
-## Combat Mechanics
-Maces now have a 60-second cooldown upon landing a successful smash attack, and mace attribute swapping has been removed (it was far too overpowered without protection enchantments). The ender pearl cooldown has been increased to 60 seconds.
-
-Blowing a goat horn now grants 60 seconds of strength to nearby players with a 5 minute cooldown. Goat horns have been added to chest loot, fishing, and are sold by the weaponsmith at level 3.
-
-Damage potions have been nerfed to compensate for the lack of sharpness and protection. Strength potions now only give +1 attack damage _per level_, and weakness potions grant -2 attack damage. Instant harming now deals 3 damage per level instead of 6.
-
-Cobwebs are now craftable from string and the price of golden apples have been halved.
-
-
-
-
