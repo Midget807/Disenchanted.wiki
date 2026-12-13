@@ -36,6 +36,6 @@ Fishing up treasure is now more common, and the treasure loot table has been con
 
 ## Other changes
 Wool blocks can now be crafted down into 4 string; likewise, amethyst blocks can be broken down into 4 amethyst shards.
+Sponges can now be crafted from sulfur, bamboo and string (uhh don't question this wacky recipe)
 
-And some other stuff i almost certainly forgot :)
-
+And possibly some other stuff i forgor
