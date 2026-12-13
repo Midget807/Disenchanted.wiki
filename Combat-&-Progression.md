@@ -22,7 +22,7 @@ Disenchanted's progression advancements tab provides an in-game progression refe
 ## Upgrade Tablets
 WIP :/
 
-## Armor
+## Armor bonuses
 All armor is now crafted using armor plating (use JEI to see recipes in-game), and each set has various attribute modifiers designed around either combat for a specific use case. In general, the idea is to encourage swapping armor sets for different situations rather than vanilla's 'one-set-fits-all'.
 
 ### Utility sets
