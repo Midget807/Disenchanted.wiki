@@ -38,38 +38,14 @@ All armor is now crafted using armor plating (use JEI to see recipes in-game), a
 
 
 ## Combat Mechanics
+Maces now have a 60-second cooldown upon landing a successful smash attack, and mace attribute swapping has been removed (it was far too overpowered without protection enchantments). The ender pearl cooldown has been increased to 60 seconds.
 
-Armour Changes 
-Leather armour provides increased safe fall distance, sneak speed, and block interaction range whilst reducing fall damage. 
+Blowing a goat horn now grants 60 seconds of strength to nearby players with a 5 minute cooldown. Goat horns have been added to chest loot, fishing, and are sold by the weaponsmith at level 3.
 
-Copper armour provides increased underwater movement speed, mining speed, and oxygen.
+Damage potions have been nerfed to compensate for the lack of sharpness and protection. Strength potions now only give +1 attack damage _per level_, and weakness potions grant -2 attack damage. Instant harming now deals 3 damage per level instead of 6.
 
-Chainmail armour ???
-
-Iron armour now provides additional armour and armour hardness, in addition to 1 bonus attack damage in exchange for slightly reduced speed.
-
-Gold armour is now meta, heavily increasing movement speed, step height and movement efficiency.
-
-Diamond armour remains vanilla?
-
-Netherite armour now provides additional armour hardness and increased max health in exchange for reduced speed. 
+Cobwebs are now craftable from string and the price of golden apples have been halved.
 
 
-Potion Changes
-Strength potions have been nerfed to +1 and +2 attack damage for strength 1 and 2 respectively.
-
-Weakness potions have been nerfed to -2 attack damage.
-
-
-Other changes
-Maces (hopefully) have been nerfed with a 60s cooldown after successful smash attack. 
-
-Goat horns, obtainable from weaponsmiths, now provide strength 1 for 1m 30s and glowing. They have a 5m cooldown. 
-
-Wind charges now have a 2.5s cooldown to prevent "high airtime gameplay".
-
-Cobwebs are craftable from string.
-
-Golden Apples have been made cheaper, only requiring 4 gold and an apple.
 
 
