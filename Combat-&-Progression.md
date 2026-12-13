@@ -1,12 +1,9 @@
 <img width="1920" alt="Visual Header" src="https://github.com/user-attachments/assets/72721be6-1ea4-4d70-9bc3-dd54aef367fd" />
 
-# WORK IN PROGRESS
-This page is very, very unfinished! I will do it tomorrow or later tonight
-
 ## Combat Mechanics
-Combat has been tweaked and rebalanced to compensate for the lack of Protection enchantments.
+Combat has been tweaked and rebalanced to compensate for the lack of protection enchantments.
 
-Maces now have a 60-second cooldown upon landing a successful smash attack, and mace attribute swapping has been removed (it was far too overpowered without protection enchantments). The ender pearl cooldown has been increased to 60 seconds.
+Maces now have a 60-second cooldown upon landing a successful smash attack, and mace attribute swapping has been removed. The ender pearl cooldown has been increased to 60 seconds.
 
 Blowing a goat horn now grants 60 seconds of strength to nearby players with a 5 minute cooldown. Goat horns have been added to chest loot, fishing, and are sold by the weaponsmith at level 3.
 
@@ -27,6 +24,7 @@ Disenchanted's progression advancements tab provides an in-game progression refe
 <img width="1185" alt="advancements" src="https://github.com/user-attachments/assets/b8f80fad-484f-4575-9187-5027efa7eac2" />
 
 ## Upgrade Tablets
+WIP :/
 
 ## Armor
 All armor is now crafted using armor plating (use JEI to see recipes in-game), and each set has various attribute modifiers designed around either combat for a specific use case. In general, the idea is to encourage swapping armor sets for different situations rather than vanilla's 'one-set-fits-all'.
