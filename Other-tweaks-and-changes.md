@@ -4,7 +4,7 @@
 ## Enchanting table & grindstone
 The enchanting table has been renamed to the **Table of Inspiration** and allows you to ~~gamble~~, uhh, roll your experience levels for random armor trims. If you have more than 40 levels you are guaranteed one of the Eye, Spire or Silence armor trims, but extra experience will be consumed. The Table of Inspiration also allows you to transmutate amethyst shards into echo shards at the cost of experience.
 
-The grindstone UI has been removed. Instead, right-clicking the grindstone with any tool grants **haste I** for 20 minutes.
+The grindstone UI has been removed. Instead, right-clicking the grindstone with any tool grants **Haste I** for 20 minutes.
 
 (For those interested in the silence trim rates (hi Jack!), it is *roughly* 1 in 50 for a small roll and 1 in 3 for a large roll.)
 
