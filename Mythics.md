@@ -2,7 +2,7 @@
 
 ## Mythics: Overview
 
-Mythics are unique and powerful weapons, each with 3 abilities and an innate enchantment. Each mythic weapon is obtained through crafting its respective ritual shard from rare materials (recipes can be viewed in JEI), and using the ritual shard on a reinforced deepslate at the Mythic Shrine (**TBC**). Doing so will alert everyone online and begin a 15 minute summoning ritual, after which the mythic will drop. _Each mythic ritual can only be completed once, so there may only be one of each mythic._
+Mythics are unique and powerful weapons, each with 3 abilities and an innate enchantment. Each mythic weapon is obtained through crafting its respective ritual shard from rare materials (recipes can be viewed in JEI), and using the ritual shard on a reinforced deepslate at the Shrine. Doing so will alert everyone online and begin a 15 minute summoning ritual, after which the mythic will drop. Each mythic ritual can only be completed once, so there may only be one of each mythic._
 
 The ritual shards are as follows:
 
