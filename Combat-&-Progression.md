@@ -3,7 +3,7 @@
 ## Combat Mechanics
 Combat has been tweaked and rebalanced to compensate for the lack of protection enchantments. Maces now have a 60-second cooldown upon landing a successful smash attack, and mace attribute swapping has been removed. The ender pearl cooldown has been increased to 60 seconds.
 
-Blowing a goat horn now grants 60 seconds of strength to nearby players with a 5 minute cooldown. Goat horns have been added to chest loot, fishing, and are sold by the weaponsmith at level 3. 
+Blowing a goat horn now grants 60 seconds of **Strength I** to nearby players with a 5 minute cooldown. Goat horns have been added to chest loot, fishing, and are sold by the weaponsmith at level 3. 
 
 Damage potions have been nerfed; strength potions now only give +1 attack damage _per level_, and weakness potions grant -2 attack damage. Instant harming now deals 3 damage per level instead of 6.
 
