@@ -15,17 +15,17 @@ The ritual shards are as follows:
 ## Scylla Fang
 The Scylla Fang is an ocean-themed dagger with innate riptide. Its abilities focus on debuff application and supremacy when fighting in water.
 
-<img width="400" height="637" alt="Screenshot 2026-12-13 at 7 33 25 pm" src="https://github.com/user-attachments/assets/71d4c7cb-4a3d-4330-a964-298ef6215f56" />
+<img width="400" height="600" alt="Screenshot 2026-12-13 at 7 33 25 pm" src="https://github.com/user-attachments/assets/71d4c7cb-4a3d-4330-a964-298ef6215f56" />
 
 
 ## Draconian Edge
 The Draconian Edge is a fire-themed sword with innate fire aspect. It grants its wielder high damage output and defence with a powerful active ability.
 
-<img width="400" height="711" alt="Screenshot 2026-12-13 at 7 33 16 pm" src="https://github.com/user-attachments/assets/a32274e1-3793-4172-bff0-7567f5a22167" />
+<img width="400" height="600" alt="Screenshot 2026-12-13 at 7 33 16 pm" src="https://github.com/user-attachments/assets/a32274e1-3793-4172-bff0-7567f5a22167" />
 
 
 ## Sky Fracture
 The Sky Fracture is a sky-themed spear with innate lunge. Its abilities are centered around utility and outmaneuvering opponents.
 
-<img width="400" height="663" alt="Screenshot 2026-12-13 at 7 33 34 pm" src="https://github.com/user-attachments/assets/8b198faa-3648-4738-963e-c32d769475df" />
+<img width="400" height="600" alt="Screenshot 2026-12-13 at 7 33 34 pm" src="https://github.com/user-attachments/assets/8b198faa-3648-4738-963e-c32d769475df" />
 
