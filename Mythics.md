@@ -23,7 +23,7 @@ The Scylla Fang is an ocean-themed dagger with innate riptide. Its abilities foc
 
 
 ## Draconian Edge
-The Draconian Edge is a fire-themed sword with innate fire aspect. It grants its wielder high damage output and defence with a powerful active ability.
+The Draconian Edge is a fire-themed sword with innate fire aspect. It grants its wielder high damage output and strong defence with a powerful active ability.
 
 <img width="400" height="500" alt="Screenshot 2026-12-13 at 7 33 16 pm" src="https://github.com/user-attachments/assets/a32274e1-3793-4172-bff0-7567f5a22167" />
 
