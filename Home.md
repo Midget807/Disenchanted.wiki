@@ -5,3 +5,5 @@ The goal of Disenchanted is to make Minecraft's equipment more RPG-like and less
 This wiki serves as a general reference for Disenchanted. **Crafting recipes can be viewed with JEI in-game** and the Disenchanted advancements tab provides a general progression overview.
 
 **The wiki is currently a work in progress! Some pages are still incomplete**
+
+
