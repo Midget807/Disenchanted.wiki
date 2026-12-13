@@ -4,7 +4,7 @@
 
 Mythics are unique and powerful weapons, each with 3 abilities and an innate enchantment. Each mythic weapon is obtained through crafting its respective ritual shard from rare materials (recipes can be viewed in JEI), and using the ritual shard on a reinforced deepslate at the Shrine. 
 
-Doing so will alert everyone online and begin a 15 minute summoning ritual, after which the mythic will drop. Everybody within 15 blocks of the altar when the ritual begins is blessed with resistance for the ritual's duration. 
+Doing so will alert everyone online and begin a 15 minute summoning ritual, after which the mythic will drop. All players near the altar when the ritual begins gain **Resistance I** for the ritual's duration. 
 
 _Each mythic ritual can only be completed once, so there may only be one of each mythic._
 
