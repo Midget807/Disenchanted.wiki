@@ -10,7 +10,7 @@ _Each mythic ritual can only be completed once, so there may only be one of each
 
 The ritual shards are as follows:
 
-**The Abyssopalegic Shard**: Begins the ritual for the Scylla.
+**The Abyssal Fang**: Begins the ritual for the Scylla.
 
 **The Infernal Shard**: Begins the ritual for the Draconian Edge.
 
