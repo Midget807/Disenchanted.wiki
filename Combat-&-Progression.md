@@ -23,8 +23,23 @@ Certain tools and materials gain innate enchantments. More expensive tools gain 
 
 
 ## Upgrade Tablets
-WIP :/
+Upgrade tablets are required to upgrade iron gear to diamond and netherite.
 
+### Overworld Tablet
+Used alongside a heavy crystal to upgrade iron gear to diamond. Obtained by combining a Harvest tablet fragment and Vault tablet fragment.
+
+**Harvest Tablet Fragment**: A 1/50 drop from harvesting wheat, carrots, potatoes, beetroot, or fished up with a roughly 8% chance (you will need to fish in a large body of water as it occupies the treasure loot table).
+
+**Vault Tablet Fragment**: Found predominantly in trial chamber loot and is dropped alongside trial keys after clearing a spawner. Can also be found fairly commonly in mineshaft and dungeon chests.
+
+### Underworld Tablet
+Used alongside a netherite ingot to upgrade iron gear to netherite. Obtained by combining a Fortress tablet fragment and Bastion tablet fragment.
+
+**Fortress Tablet Fragment**: Found commonly in fortress chests, or dropped by wither skeletons with a 20% rate.
+
+**Vault Tablet Fragment**: When bartering with piglins, they have a 1 in 5 chance of dropping a Bastion tablet _alongside _their usual barter loot.
+
+<sub> Below are smithing recipe examples.
 <img width="2226" alt="smithing_upgrade_examplkes" src="https://github.com/user-attachments/assets/236c258c-7161-4cfc-a35e-1a0d4b886a49" />
 
 ## Fletching Rework
