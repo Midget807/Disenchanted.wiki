@@ -18,7 +18,6 @@ Netherite is now an **equal tier** to Diamond rather than a direct upgrade, and 
 Certain tools and materials gain innate enchantments. More expensive tools gain a mining efficiency bonus; diamond/copper tools have silk touch and gold tools have innate fortune. Armor gains [set-specific attribute bonuses](#armor) designed to replace vanilla's enchantments. 
 
 <sub> Disenchanted's progression advancements tab (see below) provides an in-game progression reference.
-
 <img width="1880" alt="advancements" src="https://github.com/user-attachments/assets/90307cac-7178-41b9-8775-55a53b883e85" />
 
 
