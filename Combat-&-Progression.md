@@ -19,7 +19,8 @@ Certain tools and materials gain innate enchantments. More expensive tools gain 
 
 <sub> Disenchanted's progression advancements tab (see below) provides an in-game progression reference.
 
-<img width="1185" alt="advancements" src="https://github.com/user-attachments/assets/b8f80fad-484f-4575-9187-5027efa7eac2" />
+<img width="1880" alt="advancements" src="https://github.com/user-attachments/assets/90307cac-7178-41b9-8775-55a53b883e85" />
+
 
 ## Upgrade Tablets
 WIP :/
