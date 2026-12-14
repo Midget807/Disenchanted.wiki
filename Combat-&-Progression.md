@@ -24,7 +24,7 @@ Certain tools and materials gain innate enchantments. More expensive tools gain 
 ## Upgrade Tablets
 WIP :/
 
-<img width="1484" alt="smithing_upgrade_examplkes" src="https://github.com/user-attachments/assets/3e446781-a54e-4362-8017-ffef7075727b" />
+<img width="2226" alt="smithing_upgrade_examplkes" src="https://github.com/user-attachments/assets/236c258c-7161-4cfc-a35e-1a0d4b886a49" />
 
 ## Fletching Rework
 WIP :/
