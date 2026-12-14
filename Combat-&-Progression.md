@@ -56,7 +56,7 @@ All armor is now crafted using armor plating (use JEI to see recipes in-game), a
 **Gold/ Hermes' armor**: Grants bonus movement speed and step height (allows you to climb 1-block ledges without jumping).
 
 ### Combat sets
-**Chainmail / Duelist's armor**: Buffed from vanilla and gains a small amount of armor toughness. Serves as a cost effective combat set requiring less iron to craft than vanilla iron armor.
+**Chainmail / Duelist's armor**: Now craftable, buffed from vanilla and gains a small amount of armor toughness. Serves as a cost effective combat set requiring less iron to craft than vanilla iron armor. Also gives pufferfish resistance because why not?
 
 **Iron / Knight's armor**: Buffed from vanilla and gains a moderate amount of armor toughness. A full set requires 4 diamonds to craft; serves as an intermediate between chainmail and the later tiers and has been balanced to be competitive in combat even against the highest tiers. Has innate blast protection.
 
