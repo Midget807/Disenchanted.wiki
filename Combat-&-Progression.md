@@ -1,5 +1,14 @@
 <img width="1920" alt="Visual Header" src="https://github.com/user-attachments/assets/72721be6-1ea4-4d70-9bc3-dd54aef367fd" />
 
+## Combat Tweaks
+Combat has been tweaked and rebalanced to compensate for the lack of protection enchantments. Maces now have a 60-second cooldown upon landing a successful smash attack, and mace attribute swapping has been removed. The ender pearl cooldown has been increased to 60 seconds.
+
+Blowing a goat horn now grants 60 seconds of **Strength I** to nearby players with a 5 minute cooldown. Goat horns have been added to chest loot, fishing, and are sold by the weaponsmith at level 3. 
+
+Damage potions have been nerfed; strength potions now only give +1 attack damage _per level_, and weakness potions grant -2 attack damage. Instant harming now deals 2 damage per level instead of 6.
+
+Cobwebs are now craftable from string, and the price of golden apples have been halved.
+
 ## Progression & Equipment
 
 **Durability and _applied_ enchantments have been entirely removed**. Tweaks have been made to crafting so that earlygame gear is cheaper and mid-lategame gear is more expensive (there are no enchantments to apply anymore, so the total time to get max gear is much lower). 
@@ -14,15 +23,6 @@ Certain tools and materials gain innate enchantments. More expensive tools gain 
 
 ## Upgrade Tablets
 WIP :/
-
-## Combat Tweaks
-Combat has been tweaked and rebalanced to compensate for the lack of protection enchantments. Maces now have a 60-second cooldown upon landing a successful smash attack, and mace attribute swapping has been removed. The ender pearl cooldown has been increased to 60 seconds.
-
-Blowing a goat horn now grants 60 seconds of **Strength I** to nearby players with a 5 minute cooldown. Goat horns have been added to chest loot, fishing, and are sold by the weaponsmith at level 3. 
-
-Damage potions have been nerfed; strength potions now only give +1 attack damage _per level_, and weakness potions grant -2 attack damage. Instant harming now deals 2 damage per level instead of 6.
-
-Cobwebs are now craftable from string, and the price of golden apples have been halved.
 
 ## Fletching Rework
 WIP :/
