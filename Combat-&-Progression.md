@@ -24,10 +24,13 @@ Certain tools and materials gain innate enchantments. More expensive tools gain 
 ## Upgrade Tablets
 WIP :/
 
+<img width="1484" alt="smithing_upgrade_examplkes" src="https://github.com/user-attachments/assets/3e446781-a54e-4362-8017-ffef7075727b" />
+
 ## Fletching Rework
 WIP :/
 
 ## Armor bonuses
+
 All armor is now crafted using armor plating (use JEI to see recipes in-game), and each set has various attribute modifiers designed around either combat for a specific use case. In general, the idea is to encourage swapping armor sets for different situations rather than vanilla's 'one-set-fits-all'.
 
 ### Utility sets
