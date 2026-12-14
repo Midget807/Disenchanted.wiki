@@ -9,6 +9,9 @@ Damage potions have been nerfed; strength potions now only give +1 attack damage
 
 Cobwebs are now craftable from string, and the price of golden apples have been halved.
 
+## Fletching and Archery overhaul
+WIP :/
+
 ## Progression & Equipment
 
 **Durability and _applied_ enchantments have been entirely removed**. Tweaks have been made to crafting so that earlygame gear is cheaper and mid-lategame gear is more expensive (there are no enchantments to apply anymore, so the total time to get max gear is much lower). 
@@ -40,9 +43,6 @@ Used alongside a netherite ingot to upgrade iron gear to netherite. Obtained by 
 
 <sub> Below are smithing recipe examples.
 <img width="2226" alt="smithing_upgrade_examplkes" src="https://github.com/user-attachments/assets/236c258c-7161-4cfc-a35e-1a0d4b886a49" />
-
-## Fletching Rework
-WIP :/
 
 ## Armor bonuses
 
