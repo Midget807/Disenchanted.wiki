@@ -21,13 +21,15 @@ Certain tools and materials gain innate enchantments. More expensive tools gain 
 <img width="1880" alt="advancements" src="https://github.com/user-attachments/assets/90307cac-7178-41b9-8775-55a53b883e85" />
 
 ## Fletching and Archery overhaul
-The Fletching table now allows you to fletch arrows at a reduced price and upgrade arrows to new variants. The Longbow and Heavy Crossbow have been introduced as direct upgrades to the bow and crossbow respectively. As usual, recipes can be viewed in JEI. This content has been ported from [A Few More Weapons](https://modrinth.com/mod/a-few-more-weapons).
+The Fletching table now allows you to fletch arrows at a reduced price and upgrade arrows to new variants. The Longbow and Heavy Crossbow have been introduced as direct upgrades to the bow and crossbow respectively. This content has been ported from [A Few More Weapons](https://modrinth.com/mod/a-few-more-weapons).
 
 ### New Ranged Weapons
 
 **Longbow:** Direct upgrade to the bow, dealing more damage.
 
 **Heavy Crossbow:** Allows you to insert 3 arrows of different variants into the crossbow, and fire all 3 in quick succession.
+
+Recipes can be viewed in JEI.
 
 ### Arrow Variants
 
@@ -40,6 +42,11 @@ The Fletching table now allows you to fletch arrows at a reduced price and upgra
 **Magic Arrow:** Flies for a short amount of time, phasing through blocks and damaging all entities hit. It is not affected by gravity.
 
 **Echo Arrow:** Periodically highlights all entities in a 16 block radius of the arrow.
+
+***DUE TO AN ISSUE WITH JEI, RECIPES ARE NOT VIEWABLE IN-GAME FOR THESE ITEMS.
+<sub> Fletching Recipes:
+
+<img width="405" alt="Fletching Recipes" src="https://github.com/user-attachments/assets/80885e90-ecd3-4742-98c8-163d33216b47" />
 
 ## Upgrade Tablets
 Upgrade tablets are required to upgrade iron gear to diamond and netherite.
@@ -65,7 +72,7 @@ Used alongside a netherite ingot to upgrade iron gear to netherite. Obtained by 
 
 ## Armor bonuses
 
-All armor is now crafted using armor plating (use JEI to see recipes in-game), and each set has various attribute modifiers designed around either combat for a specific use case. In general, the idea is to encourage swapping armor sets for different situations rather than vanilla's 'one-set-fits-all'.
+All armor is now crafted using armor plating (as usual, recipes can be viewed in JEI), and each set has various attribute modifiers designed around either combat for a specific use case. In general, the idea is to encourage swapping armor sets for different situations rather than vanilla's 'one-set-fits-all'.
 
 ### Utility sets
 **Leather / Wanderer's armor**: Grants feather falling, increased safe fall distance, swift sneak and block reach. A helpful set designed to make building and exploring smoother.
