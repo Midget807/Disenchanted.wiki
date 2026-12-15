@@ -7,7 +7,7 @@ Blowing a goat horn now grants 60 seconds of **Strength I** to nearby players wi
 
 Damage potions have been nerfed; strength potions now only give +1 attack damage _per level_, and weakness potions grant -2 attack damage. Instant harming now deals 3 damage per level instead of 6.
 
-Cobwebs are now craftable from string, and the price of golden apples have been halved. The wind charge recipe has been doubled, and pufferfish are now craftable.
+Cobwebs are now craftable from string, and the price of golden apples have been halved. The wind charge recipe has been doubled, and pufferfish are now craftable and pierce armor.
 
 ## Progression & Equipment
 
