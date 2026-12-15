@@ -6,6 +6,6 @@ This wiki serves as a general reference for Disenchanted. **Crafting recipes can
 
 To get started, check out the changes to [progression and combat](https://github.com/Midget807/Disenchanted/wiki/Combat-&-Progression).
 
-**The wiki is currently a work in progress! Some pages are still incomplete**
+**Disclaimer: The mod is currently in final phases of development and specific details may change!**
 
 
