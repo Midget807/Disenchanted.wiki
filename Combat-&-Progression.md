@@ -5,7 +5,7 @@ Combat has been tweaked and rebalanced to compensate for the lack of protection 
 
 Blowing a goat horn now grants 60 seconds of **Strength I** to nearby players with a 5 minute cooldown. Goat horns have been added to chest loot, fishing, and are sold by the weaponsmith at level 3. 
 
-Damage potions have been nerfed; strength potions now only give +1 attack damage _per level_, and weakness potions grant -2 attack damage. Instant harming now deals 2 damage per level instead of 6.
+Damage potions have been nerfed; strength potions now only give +1 attack damage _per level_, and weakness potions grant -2 attack damage. Instant harming now deals 3 damage per level instead of 6.
 
 Cobwebs are now craftable from string, and the price of golden apples have been halved.
 
