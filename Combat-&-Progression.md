@@ -9,9 +9,6 @@ Damage potions have been nerfed; strength potions now only give +1 attack damage
 
 Cobwebs are now craftable from string, and the price of golden apples have been halved.
 
-## Fletching and Archery overhaul
-WIP :/
-
 ## Progression & Equipment
 
 **Durability and _applied_ enchantments have been entirely removed**. Tweaks have been made to crafting so that earlygame gear is cheaper and mid-lategame gear is more expensive (there are no enchantments to apply anymore, so the total time to get max gear is much lower). 
@@ -23,6 +20,26 @@ Certain tools and materials gain innate enchantments. More expensive tools gain 
 <sub> Disenchanted's progression advancements tab (see below) provides an in-game progression reference.
 <img width="1880" alt="advancements" src="https://github.com/user-attachments/assets/90307cac-7178-41b9-8775-55a53b883e85" />
 
+## Fletching and Archery overhaul
+The Fletching table now allows you to fletch arrows at a reduced price and upgrade arrows to new variants. The Longbow and Heavy Crossbow have been introduced as direct upgrades to the bow and crossbow respectively. As usual, recipes can be viewed in JEI. This content has been ported from [A Few More Weapons](https://modrinth.com/mod/a-few-more-weapons).
+
+### New Ranged Weapons
+
+**Longbow:** Direct upgrade to the bow, dealing more damage.
+
+**Heavy Crossbow:** Allows you to insert 3 arrows of different variants into the crossbow, and fire all 3 in quick succession.
+
+### Arrow Variants
+
+**Frost Arrow:** Freezes water and slows opponents with the powdered snow effect.
+
+**Explosive Arrow:** Explodes on impact and does not damage terrain.
+
+**Ricochet Arrow:** Can bounce two times off solid surfaces before landing.
+
+**Magic Arrow:** Flies for a short amount of time, phasing through blocks and damaging all entities hit. It is not affected by gravity.
+
+**Echo Arrow:** Periodically highlights all entities in a 16 block radius of the arrow.
 
 ## Upgrade Tablets
 Upgrade tablets are required to upgrade iron gear to diamond and netherite.
@@ -43,6 +60,8 @@ Used alongside a netherite ingot to upgrade iron gear to netherite. Obtained by 
 
 <sub> Below are smithing recipe examples.
 <img width="2226" alt="smithing_upgrade_examplkes" src="https://github.com/user-attachments/assets/236c258c-7161-4cfc-a35e-1a0d4b886a49" />
+
+
 
 ## Armor bonuses
 
