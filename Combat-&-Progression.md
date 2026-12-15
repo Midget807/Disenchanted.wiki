@@ -43,7 +43,8 @@ Recipes can be viewed in JEI.
 
 **Echo Arrow:** Periodically highlights all entities in a 16 block radius of the arrow.
 
-***DUE TO AN ISSUE WITH JEI, RECIPES ARE NOT VIEWABLE IN-GAME FOR THESE ITEMS.
+***DUE TO AN ISSUE WITH JEI, RECIPES ARE NOT VIEWABLE IN-GAME FOR THESE ITEMS.**
+
 <sub> Fletching Recipes:
 
 <img width="405" alt="Fletching Recipes" src="https://github.com/user-attachments/assets/80885e90-ecd3-4742-98c8-163d33216b47" />
