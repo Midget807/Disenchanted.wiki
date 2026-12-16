@@ -96,7 +96,7 @@ All **Tridents** gain Loyalty III.
 All armor is now crafted using armor plating (as usual, recipes can be viewed in JEI), and each set has various attribute modifiers designed around either combat for a specific use case. In general, the idea is to encourage swapping armor sets for different situations rather than vanilla's 'one-set-fits-all'.
 
 ### Utility sets
-**Leather / Wanderer's armor**: Grants feather falling, increased safe fall distance, swift sneak and block reach. A helpful set designed to make building and exploring smoother.
+**Leather / Wanderer's armor**: Grants feather falling, increased safe fall distance, swift sneak and extra block reach. A helpful set designed to make building and exploring smoother.
 
 **Copper / Diver's armor**: Grants the equivalent of depth strider, aqua affinity and respiration.
 
