@@ -71,6 +71,26 @@ Used alongside a netherite ingot to upgrade iron gear to netherite. Obtained by 
 
 ## Innate Enchantments
 
+**Copper** and **Diamond** tools gain Silk Touch.
+
+**Gold** and **Netherite** tools gain Fortune II.
+
+**Chainmail** and **Diamond** armor gains Projectile Protection II (all pieces). 
+
+**Iron** armor gains Blast Protection II (all pieces). 
+
+**Netherite** armor gains Fire Resistance I (all pieces). 
+
+**Wooden** swords gain Bane of Arthropods III.
+
+**Stone** weapons gain Fire Resistance I (sword, spear & axe). 
+
+**Copper** swords gain Sweeping Edge III.
+
+**Diamond** swords gain Smite III.
+
+All **Tridents** gain Loyalty III.
+
 ## Armor bonuses
 
 All armor is now crafted using armor plating (as usual, recipes can be viewed in JEI), and each set has various attribute modifiers designed around either combat for a specific use case. In general, the idea is to encourage swapping armor sets for different situations rather than vanilla's 'one-set-fits-all'.
