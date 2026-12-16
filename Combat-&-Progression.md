@@ -15,7 +15,7 @@ Cobwebs are now craftable from string, and the price of golden apples have been 
 
 Netherite is now an **equal tier** to Diamond rather than a direct upgrade, and both are upgraded from iron equipment using [upgrade tablets](#upgrade-tablets) at a smithing table. Chainmail is now craftable and serves as an early-game iron armor. Again, recipes can be viewed in-game via JEI.
 
-Certain tools and materials gain innate enchantments. More expensive tools gain a mining efficiency bonus; diamond/copper tools have silk touch and gold tools have innate fortune. Armor gains [set-specific attribute bonuses](#armor) designed to replace vanilla's enchantments. 
+Certain tools and materials gain [innate enchantments](#innate_enchantments), and armor gains [set-specific attribute bonuses](#armor).
 
 <sub> Disenchanted's progression advancements tab (see below) provides an in-game progression reference.
 <img width="1880" alt="advancements" src="https://github.com/user-attachments/assets/90307cac-7178-41b9-8775-55a53b883e85" />
@@ -69,7 +69,7 @@ Used alongside a netherite ingot to upgrade iron gear to netherite. Obtained by 
 <sub> Below are smithing recipe examples.
 <img width="2226" alt="smithing_upgrade_examplkes" src="https://github.com/user-attachments/assets/236c258c-7161-4cfc-a35e-1a0d4b886a49" />
 
-
+## Innate Enchantments
 
 ## Armor bonuses
 
