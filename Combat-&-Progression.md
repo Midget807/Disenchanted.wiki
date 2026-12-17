@@ -72,7 +72,7 @@ Used alongside a netherite ingot to upgrade iron gear to netherite. Obtained by 
 
 **Fortress Tablet Fragment**: Found commonly in fortress chests, or dropped by wither skeletons with a 20% rate.
 
-**Vault Tablet Fragment**: When bartering with piglins, they have a 1 in 5 chance of dropping a Bastion tablet _alongside_ their usual barter loot.
+**Vault Tablet Fragment**: When bartering with piglins, they have a 1 in 8 chance of dropping a Bastion tablet _alongside_ their usual barter loot.
 
 <sub> Below are smithing recipe examples.
 <img width="2226" alt="smithing_upgrade_examplkes" src="https://github.com/user-attachments/assets/236c258c-7161-4cfc-a35e-1a0d4b886a49" />
