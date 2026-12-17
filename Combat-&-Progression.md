@@ -79,21 +79,21 @@ Used alongside a netherite ingot to upgrade iron gear to netherite. Obtained by 
 
 * **Gold** and **Netherite** tools gain Fortune II.
 
-**Chainmail** and **Diamond** armor gains Projectile Protection II (all pieces). 
+* **Wooden** swords gain Bane of Arthropods III.
 
-**Iron** armor gains Blast Protection II (all pieces). 
+* **Stone** weapons gain Fire Resistance I (sword, spear & axe). 
 
-**Netherite** armor gains Fire Resistance I (all pieces). 
+* **Copper** swords gain Sweeping Edge III.
 
-**Wooden** swords gain Bane of Arthropods III.
+* **Diamond** swords gain Smite III.
 
-**Stone** weapons gain Fire Resistance I (sword, spear & axe). 
+* All **Tridents** gain Loyalty III.
 
-**Copper** swords gain Sweeping Edge III.
+* **Chainmail** and **Diamond** armor gains Projectile Protection II (all pieces). 
 
-**Diamond** swords gain Smite III.
+* **Iron** armor gains Blast Protection II (all pieces). 
 
-All **Tridents** gain Loyalty III.
+* **Netherite** armor gains Fire Resistance I (all pieces). 
 
 ## Armor bonuses
 
