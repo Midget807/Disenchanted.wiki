@@ -81,7 +81,9 @@ Used alongside a netherite ingot to upgrade iron gear to netherite. Obtained by 
 
 * **Wooden** swords gain Bane of Arthropods III.
 
-* **Stone** weapons gain Fire Resistance I (sword, spear & axe). 
+* **Stone** weapons gain Knockback I (sword, spear & axe). 
+
+* The **Stone** shovel and hoe gain Knockback II. 
 
 * **Copper** swords gain Sweeping Edge III.
 
