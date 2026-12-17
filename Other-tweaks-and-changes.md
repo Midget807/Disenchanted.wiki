@@ -38,6 +38,8 @@ Fishing up treasure is now more common, and the treasure loot table has been con
 Wool blocks can now be crafted down into 4 string; likewise, amethyst blocks can be broken down into 4 amethyst shards.
 Sponges can now be crafted from sulfur, bamboo and string (uhh don't question this wacky recipe)
 
+Creepers no longer deal block damage and enderman griefing has been disabled.
+
 The **Cobweb Cleaner** is a new quality-of-life cheat item that can instant mine cobwebs. It is craftable from shears + lapis and is to be used _solely_ for cleaning up webs after PVP. It is NOT to be used in PvP (abusing this item by using it in PVP is bannable so don't).
 
 Glistering melon block.
