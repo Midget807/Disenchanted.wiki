@@ -17,7 +17,7 @@ Combat has been tweaked and rebalanced to compensate for the lack of protection 
 
 **Durability and _applied_ enchantments have been entirely removed**. Tweaks have been made to crafting so that earlygame gear is cheaper and mid-lategame gear is more expensive (there are no enchantments to apply anymore, so the total time to get max gear is much lower). 
 
-Netherite is now an **equal tier** to Diamond rather than a direct upgrade, and both are upgraded from iron equipment using [upgrade tablets](#upgrade-tablets) at a smithing table. Chainmail is now craftable and serves as an early-game iron armor. Again, recipes can be viewed in-game via JEI.
+The Netherite Ingot recipe yield has been **doubled**. Netherite is now an **equal tier** to Diamond rather than a direct upgrade, and both are upgraded from iron equipment using [upgrade tablets](#upgrade-tablets) at a smithing table. Chainmail is now craftable and serves as an early-game iron armor. Again, recipes can be viewed in-game via JEI.
 
 Certain tools and materials gain [innate enchantments](#innate_enchantments), and armor gains [set-specific attribute bonuses](#armor).
 
