@@ -72,7 +72,7 @@ Used alongside a netherite ingot to upgrade iron gear to netherite. Obtained by 
 
 **Fortress Tablet Fragment**: Found commonly in fortress chests, or dropped by wither skeletons with a 20% rate.
 
-**Vault Tablet Fragment**: When bartering with piglins, they have a 1 in 8 chance of dropping a Bastion tablet _alongside_ their usual barter loot.
+**Vault Tablet Fragment**: When bartering with piglins, they have a 1 in 8 chance of dropping a Bastion tablet _alongside_ the usual barter loot.
 
 <sub> Below are smithing recipe examples.
 <img width="2226" alt="smithing_upgrade_examplkes" src="https://github.com/user-attachments/assets/236c258c-7161-4cfc-a35e-1a0d4b886a49" />
@@ -105,6 +105,8 @@ Used alongside a netherite ingot to upgrade iron gear to netherite. Obtained by 
 
 All armor is now crafted using armor plating (as usual, recipes can be viewed in JEI), and each set has various attribute modifiers designed around either combat for a specific use case. In general, the idea is to encourage swapping armor sets for different situations rather than vanilla's 'one-set-fits-all'.
 
+These bonuses apply per piece; they are **not** set bonuses.
+
 ### Utility sets
 **Leather / Wanderer's armor**: Grants feather falling, increased safe fall distance, swift sneak and extra block reach. A helpful set designed to make building and exploring smoother.
 
@@ -119,4 +121,4 @@ All armor is now crafted using armor plating (as usual, recipes can be viewed in
 
 **Diamond / Paladin's armor**: Retains vanilla stats. Offers superior protection without sacrificing movement speed. Has innate projectile protection.
 
-**Netherite / Titan's armor**: Powerful but heavy; the full set grants 2 bonus hearts at the cost of movement speed. Has innate fire protection.
+**Netherite / Titan's armor**: Powerful but heavy; the each piece set grants a bonus half heart of health at the cost of movement speed. Has innate fire protection.
