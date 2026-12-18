@@ -97,7 +97,7 @@ Used alongside a netherite ingot to upgrade iron gear to netherite. Obtained by 
 
 * **Chainmail** and **Diamond** armor gains Projectile Protection II (all pieces). 
 
-* **Netherite** armor gains Fire Resistance I (all pieces). 
+* **Netherite** armor gains Fire Resistance II (all pieces). 
 
 ## Armor bonuses
 
