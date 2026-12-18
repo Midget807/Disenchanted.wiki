@@ -5,7 +5,7 @@ Combat has been tweaked and rebalanced to compensate for the lack of protection 
 
 * Maces now have a 60-second cooldown upon landing a successful smash attack, and mace attribute swapping has been removed. The bonus smash damage has been capped at 20 (10 hearts).
 
-* The price of golden apples have been halved. They now also have a **5-second cooldown** to prevent becoming immortal by spam-chugging golden apples.
+* The price of golden apples have been halved. They now also have a **3-second cooldown** to prevent becoming immortal by spam-chugging golden apples.
 
 * The ender pearl cooldown has been increased to 60 seconds.
 
