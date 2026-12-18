@@ -99,6 +99,8 @@ Used alongside a netherite ingot to upgrade iron gear to netherite. Obtained by 
 
 * **Netherite** armor gains Fire Resistance II (all pieces). 
 
+Finally, tools now mine quicker. Iron, copper and gold gain efficiency boosts equivalent to Efficiency II, while Diamond and Netherite gain an equivalent efficiency boost to Efficiency V.
+
 ## Armor bonuses
 
 All armor is now crafted using armor plating (as usual, recipes can be viewed in JEI), and each set has various attribute modifiers designed around either combat for a specific use case. In general, the idea is to encourage swapping armor sets for different situations rather than vanilla's 'one-set-fits-all'.
