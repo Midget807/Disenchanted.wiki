@@ -97,8 +97,6 @@ Used alongside a netherite ingot to upgrade iron gear to netherite. Obtained by 
 
 * **Chainmail** and **Diamond** armor gains Projectile Protection II (all pieces). 
 
-* **Iron** armor gains Blast Protection II (all pieces). 
-
 * **Netherite** armor gains Fire Resistance I (all pieces). 
 
 ## Armor bonuses
@@ -117,7 +115,7 @@ These bonuses apply per piece; they are **not** set bonuses.
 ### Combat sets
 **Chainmail / Duelist's armor**: Now craftable, buffed from vanilla and gains a small amount of armor toughness as well as innate projectile protection. Serves as a cost effective combat set requiring less iron to craft than vanilla iron armor. Also gives pufferfish resistance because why not?
 
-**Iron / Knight's armor**: Buffed from vanilla and gains a moderate amount of armor toughness. A full set requires 4 diamonds to craft; serves as an intermediate between chainmail and the later tiers and has been balanced to be competitive in combat even against the highest tiers. Has innate blast protection.
+**Iron / Knight's armor**: Buffed from vanilla and gains a moderate amount of armor toughness. A full set requires 4 diamonds to craft; serves as an intermediate between chainmail and the later tiers.
 
 **Diamond / Paladin's armor**: Retains vanilla stats. Offers superior protection without sacrificing movement speed. Has innate projectile protection.
 
