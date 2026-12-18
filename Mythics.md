@@ -6,7 +6,7 @@ Mythics are unique and powerful weapons, each with 3 abilities and an innate enc
 
 Doing so will alert everyone online and begin a 15 minute summoning ritual, after which the mythic will drop. All players near the altar when the ritual begins gain **Resistance I** for the ritual's duration. 
 
-_Each mythic ritual can only be completed once, so there may only be one of each mythic._
+Rituals may only be conducted between 7-10pm daily. _Each mythic ritual can only be completed once, so there may only be one of each mythic._
 
 The ritual shards are as follows:
 
