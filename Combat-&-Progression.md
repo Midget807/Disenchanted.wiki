@@ -30,6 +30,7 @@ Certain tools and materials gain [innate enchantments](#innate_enchantments), an
 
 ## Custom Equipment
 Disenchantment adds a few new equipment items. 
+
 **Armor Box:** Load up to one of each armor piece into the box. Using it will immediately swap the armor you are wearing with the contents of the box. Had a 5 second cooldown.  
 
 ## Fletching and Archery overhaul
