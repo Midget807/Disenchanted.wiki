@@ -35,7 +35,7 @@ The Fletching table now allows you to fletch arrows at a reduced price and upgra
 
 **Longbow:** Direct upgrade to the bow, dealing more damage.
 
-**Heavy Crossbow [NOT YET FUNCTIONAL]:** Allows you to insert 3 arrows of different variants into the crossbow, and fire all 3 in quick succession.
+**Heavy Crossbow:** Allows you to insert up to 3 stacks of unique arrows each into the crossbow, and fire all 3 in quick succession.
 
 Recipes can be viewed in JEI.
 
