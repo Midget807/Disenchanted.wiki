@@ -28,6 +28,10 @@ Certain tools and materials gain [innate enchantments](#innate_enchantments), an
 <sub> Disenchanted's progression advancements tab (see below) provides an in-game progression reference.
 <img width="1880" alt="advancements" src="https://github.com/user-attachments/assets/90307cac-7178-41b9-8775-55a53b883e85" />
 
+## Custom Equipment
+Disenchantment adds a few new equipment items. 
+**Armor Box:** Load up to one of each armor piece into the box. Using it will immediately swap the armor you are wearing with the contents of the box. Had a 5 second cooldown.  
+
 ## Fletching and Archery overhaul
 The Fletching table now allows you to fletch arrows at a reduced price and upgrade arrows to new variants. The Longbow and Heavy Crossbow have been introduced as direct upgrades to the bow and crossbow respectively. This content has been ported from [A Few More Weapons](https://modrinth.com/mod/a-few-more-weapons).
 
