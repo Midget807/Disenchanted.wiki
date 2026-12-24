@@ -127,3 +127,7 @@ These bonuses apply per piece; they are **not** set bonuses.
 **Diamond / Paladin's armor**: Retains vanilla stats. Offers superior protection without sacrificing movement speed. Has innate projectile protection.
 
 **Netherite / Titan's armor**: Powerful but heavy; the each piece set grants a bonus half heart of health at the cost of movement speed. Has innate fire protection.
+
+All types of horse armor are now craftable, and gain some* of the attribute bonuses of their respective humanoid armor sets. 
+
+<sub> *(not every bonus is there; for instance netherite horse armor does not grant extra health)
